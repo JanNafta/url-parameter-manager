@@ -226,10 +226,10 @@ git push origin feature/my-new-feature
 
 ## :bust_in_silhouette: Author
 
-**Jan Naftanaila** — Media Buyer & AI Automation Specialist
+**Jan Nafta**, performance marketer and user acquisition consultant. Founder of [Digital Nafta](https://digitalnafta.com).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jannafta-programmatic-performance-dsp-ssp-rtb)
-[![Email](https://img.shields.io/badge/Email-jannafta@gmail.com-red?style=flat-square&logo=gmail)](mailto:jannafta@gmail.com)
+[![Email](https://img.shields.io/badge/Email-hello@digitalnafta.com-red?style=flat-square&logo=maildotru&logoColor=white)](mailto:hello@digitalnafta.com)
 [![Calendly](https://img.shields.io/badge/Calendly-Book_a_Call-green?style=flat-square&logo=calendly)](https://calendly.com/jannafta/1-1-kickoff-call)
 
 Specializing in programmatic advertising (DSP/SSP), mobile attribution (AppsFlyer, Adjust, Branch), and user acquisition strategy for mobile apps.
@@ -246,6 +246,6 @@ MIT License — free to use, modify, and distribute. See [LICENSE](LICENSE) for 
 
 **If this tool saved you time, consider giving it a :star: on GitHub!**
 
-Made with :heart: by [JanNafta](https://www.linkedin.com/in/jannafta-programmatic-performance-dsp-ssp-rtb)
+Made with :heart: by [Jan Nafta](https://www.linkedin.com/in/jannafta-programmatic-performance-dsp-ssp-rtb)
 
 </div>

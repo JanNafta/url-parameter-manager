@@ -1,11 +1,11 @@
 # Robots.txt for URL Parameter Manager
-# https://url-params.jannafta.com
+# https://digitalnafta.com/url-builder/
 
 User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://url-params.jannafta.com/sitemap.xml
+Sitemap: https://digitalnafta.com/url-builder/sitemap.xml
 
 # Crawl-delay for polite crawling
 Crawl-delay: 1

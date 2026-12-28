@@ -28,7 +28,7 @@ export function Footer() {
                 Connect on LinkedIn
               </a>
               <a
-                href="mailto:jannafta@gmail.com?subject=Programmatic%20Campaign%20Help"
+                href="mailto:hello@digitalnafta.com?subject=Programmatic%20Campaign%20Help"
                 className="flex items-center gap-2 px-5 py-2.5 bg-white/10 border border-white/30
                          rounded-lg font-semibold hover:bg-white/20 transition-all duration-200"
               >
@@ -36,7 +36,7 @@ export function Footer() {
                 Email Me
               </a>
               <a
-                href="https://calendly.com/jannafta/1-1-kickoff-call"
+                href="https://cal.com/jannafta/growth-diagnosis"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-5 py-2.5 bg-green-500 text-white rounded-lg
